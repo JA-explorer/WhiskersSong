@@ -1,0 +1,6 @@
+{
+  "name": "Strings & Whiskers",
+  "description": "An animated short film of a fluffy kitten tumbling down a blanket hill onto giant guitar strings and discovering its own sweet melody.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
